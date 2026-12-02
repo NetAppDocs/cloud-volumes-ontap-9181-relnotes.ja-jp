@@ -20,6 +20,26 @@ Cloud Volumes ONTAP の最新バージョンで導入された機能について
 
 
 
+[[9-18-1-p9-30-november-2026]]
+== 9.18.1 P9（30 November 2026）
+
+Cloud Volumes ONTAP 9.18.1 P9 パッチが AWS、Azure、Google Cloud での展開およびアップグレードに利用できるようになりました。Console は、既存のシステムをこのパッチリリースにアップグレードするよう促します。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P9["P9パッチで修正されたバグのリストを表示する"^]（NetApp Support Site へのログインが必要です）。
+
+
+
+[[9-18-1p8hf2-30-november-2026]]
+== 9.18.1P8HF2 （2026年11月30日）
+
+すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.18.1P8HF2パッチが利用可能になりました。このパッチは、9.18.1向けのONTAPホットフィックスと互換性があります。
+
+Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console エージェント 4.12.0"^]
+
+
+
 [[9-18-1p8hf1-2-november-2026]]
 == 9.18.1P8HF1 （2026年11月2日）
 

@@ -975,4 +975,10 @@
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console エージェント 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="1648646256ac3203b40c3c723b0ef857" category="section-title">9.18.1 P9（30 November 2026）</block>
+  <block id="f665a4c77e40d3ab0cf141631a30cbf0" category="paragraph">Cloud Volumes ONTAP 9.18.1 P9 パッチが AWS、Azure、Google Cloud での展開およびアップグレードに利用できるようになりました。Console は、既存のシステムをこのパッチリリースにアップグレードするよう促します。</block>
+  <block id="4b99ccc66c896711e2667fd1c7cc5a70" category="inline-link-macro">P9パッチで修正されたバグのリストを表示する</block>
+  <block id="c1889df25d79fa016596e29cad1a4c88" category="paragraph"><block ref="42fdf0b515afe67838c0d9e641819791" category="inline-link-macro-rx"></block>（NetApp Support Site へのログインが必要です）。</block>
+  <block id="e02e89f712d7dd2cb50ea3f0155fe99e" category="section-title">9.18.1P8HF2 （2026年11月30日）</block>
+  <block id="a0009fcc6ba7a5617d6f8a0e7ac01573" category="paragraph">すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.18.1P8HF2パッチが利用可能になりました。このパッチは、9.18.1向けのONTAPホットフィックスと互換性があります。</block>
 </blocks>
